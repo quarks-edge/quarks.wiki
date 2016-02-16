@@ -4,7 +4,7 @@ Add articles, design documents, or information others might find useful to this 
 
 ##  Getting started with Quarks
 
-
+[[How do I contribute documentation?|Documentation]]
 
 ## Design documents
  

@@ -11,7 +11,7 @@ Each oplet in a  data flow graph is a stream processor, with four common types:
 
 Here's a simple example of a pipeline of four oplets, a source, S, say reading data from a sensor. S feeds a filter F that discards tuples of no interest. F is connected to M, a map operation that maps (transforms) each input tuple from F to a different tuple that is then consumed by the sink (or termination) oplet T.
 
-ADD AN IMAGE
+![](/images/pipeline.png)
 
 _Note: Other runtimes may be contributed in the future, there is no requirement for there to be a single runtime for Quarks._
 ## Oplets

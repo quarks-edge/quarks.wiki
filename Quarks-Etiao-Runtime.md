@@ -1,0 +1,26 @@
+# Quarks Etiao Runtime
+## Introduction
+Quarks provides a runtime [_etaio_](http://quarks-edge.github.io/quarks/docs/javadoc/index.html?quarks/runtime/etiao/package-summary.html) to execute Quarks applications.
+Etiao executes a data flow graph consisting of _oplets_ connected by _streams_. A _stream_ is an endless sequence of _tuples_ or data items.
+
+Each oplet in a  data flow graph is a stream processor, with three common types:
+* Source oplet : Sources (originates) streams typically creating tuples from sensors etc.
+* Intermediate oplet : Processes tuples on its input(s) and submit tuples to it output(s) based upon its processing.
+* Sink oplet : Sinks (terminates) a stream by processing its tuples and sending them to an external system, such as an IoT scale message hub for further analytics by back-end systems.
+
+Here's a simple example of a pipeline of four oplets, a source, S, say reading data from a sensor. S feeds a filter F that discards tuples of no interest. F is connected to M, a map operation that maps (transforms) each input tuple from F to a different tuple that is then consumed by the sink (or termination) oplet T.
+
+ADD AN IMAGE
+
+_Note: Other runtimes may be contributed in the future, there is no requirement for there to be a single runtime for Quarks._
+## Oplets
+
+An [_oplet_](http://quarks-edge.github.io/quarks/docs/javadoc/index.html?quarks/oplet/Oplet.html) is a stream processor that can have 0-N input ports and 0-M output ports. Tuples on streams connected to an oplet's input port are delivered to the oplet for processing. The oplet submits tuples to its output ports which results in the tuples being present on the connected streams.
+
+As far as the runtime is concerned an _oplet_ is generally a black box.
+
+## Etiao
+
+Etiao is a micro-kernel runtime with the premise that _EveryThing_Is_An_Oplet_.
+
+Thus the philosophy is that the runtime remains very simple, and any new functionality is implemented by new oplets and addition of new or existing oplets to the graph. So the generic oplet programming model itself is used to provide additional functionality.

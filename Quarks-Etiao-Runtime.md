@@ -11,7 +11,7 @@ Each oplet in a  data flow graph is a stream processor, with four common types:
 
 Here's a simple example of a pipeline of four oplets, a source, S, say reading data from a sensor. S feeds a filter F that discards tuples of no interest. F is connected to M, a map operation that maps (transforms) each input tuple from F to a different tuple that is then consumed by the sink (or termination) oplet T.
 
-![](/images/pipeline.png)
+![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/pipeline.png)
 
 _Note: Other runtimes may be contributed in the future, there is no requirement for there to be a single runtime for Quarks._
 ## Oplets
@@ -52,14 +52,14 @@ As Quarks evolves it is anticipated there will be more stream transformations an
 ### Threading model
 The threading model for execution is actually driven by operators. The core functionality executes immediate downstream processing on the same thread. Source operators are the starting point for a flow, and so the source operator defines its threading model. For example, again with this pipeline:
 
-ADD IMAGE
+![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/pipeline.png)
 
 * If S was an instance of [ProcessSource](http://quarks-edge.github.io/quarks/docs/javadoc/index.html?quarks/oplet/core/ProcessSource.html) then the single thread S creates would execute the complete pipeline, executing S to create the tuple, then processing it in order of F, M & T.
 * If was an instance of [PeriodicSource](http://quarks-edge.github.io/quarks/docs/javadoc/index.html?quarks/oplet/core/PeriodicSource.html) then S,F,M & T are executed as a single task in an executor. So S,F,M & T are executed by the same thread for a given source tuple, but potentially on different threads for each tuple if the executor has a thread pool.
 
 Additional threading currently can be manually inserted using the topology api, say for example by using the isolate() utility. If this was executed after F then the graph would look like:
 
-ADD IMAGE
+![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/pipeline_isolate.png)
 
 In this case S,F would always be executed on the same thread, but M,S are executed on a different thread, as the I oplet performs the hand off from one thread to another.
 

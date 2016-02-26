@@ -21,7 +21,7 @@ As far as the runtime is concerned an _oplet_ is generally a black box.
 
 ## Etiao
 
-Etiao is a micro-kernel runtime with the premise that _EveryThing_Is_An_Oplet_.
+Etiao is a micro-kernel runtime with the premise that _EveryThing Is An Oplet_.
 
 Thus the philosophy is that the runtime remains very simple, and any new functionality is implemented by new oplets and addition of new or existing oplets to the graph. So the generic oplet programming model itself is used to provide additional functionality.
 
@@ -31,3 +31,11 @@ The Etiao runtime performs this fundamental functionality:
 * Support submission of a tuple to an oplet's output port is processed by the connected downstream oplet as an input tuple, on the same thread. Again threading models are implemented by oplets inserted into the graph, not the runtime.
 * Support unconnected input and output ports for an oplet.
 * Support exception handling - probably more work needed here.
+
+### Additional functionality
+
+Additional functionality is added through the addition of oplets to the graph, in one of two ways.
+* A higher level api may implement a single logical function by inserting one or more oplets into the graph 
+
+### Threading model
+The threading model for execution is actually driven by operators.

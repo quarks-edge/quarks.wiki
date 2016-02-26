@@ -24,3 +24,10 @@ As far as the runtime is concerned an _oplet_ is generally a black box.
 Etiao is a micro-kernel runtime with the premise that _EveryThing_Is_An_Oplet_.
 
 Thus the philosophy is that the runtime remains very simple, and any new functionality is implemented by new oplets and addition of new or existing oplets to the graph. So the generic oplet programming model itself is used to provide additional functionality.
+
+The Etiao runtime performs this fundamental functionality:
+* Support execution of a connected graph of oplets including start, stop and in the future pause, resume.
+* Support a direct single connection between a oplet output port and another oplet's input port. Namely fan-out and fan-in is not supported by the runtime itself, but instead by oplets.
+* Support submission of a tuple to an oplet's output port is processed by the connected downstream oplet as an input tuple, on the same thread. Again threading models are implemented by oplets inserted into the graph, not the runtime.
+* Support unconnected input and output ports for an oplet.
+* Support exception handling - probably more work needed here.

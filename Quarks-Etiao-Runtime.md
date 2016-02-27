@@ -61,7 +61,7 @@ Additional threading currently can be manually inserted using the topology api, 
 
 ![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/pipeline_isolate.png)
 
-In this case S,F would always be executed on the same thread, but M,S are executed on a different thread, as the I oplet performs the hand off from one thread to another.
+In this case S,F would always be executed on the same thread, but M,T are executed on a different thread, as the I oplet performs the hand off from one thread to another.
 
 In the future standard transformations might exist that could:
 * Simply ensure each oplet was executed independently

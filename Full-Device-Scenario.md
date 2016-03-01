@@ -28,4 +28,4 @@ DirectProvider may remain as the most basic provider, while a new provider might
 
 ## Diagram
 
-![](/images/FullScenario.png)
+![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/FullScenario.png)

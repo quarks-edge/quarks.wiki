@@ -40,4 +40,4 @@ Here is a potential example deployment (showing only a single device) with:
 
 * Have a core function be the provider generate a stream of job status events (start, stop, add, pause etc.).
   * This can then have any local analytics performed on it as well as a system app to send the events back to the message hub.
-  * similar for metrics?
+* Similarly, have a function which reads registered metrics and generates a stream of metric values.  A system app can have a PeriodicSource running this function to send metrics back to the hub.

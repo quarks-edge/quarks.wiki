@@ -9,7 +9,7 @@ From discussions with a couple of potential Quarks users some themes are emergin
 * Application state needs to be reported back through the message hub to interested consumers.
 * Application metrics need to be be reported back through the message hub to interested consumers.
 
-# Current State (1st March 2016)
+## Current State (1st March 2016)
 
 All of the above are in the general vision for Quarks, but not all are implemented.
 
@@ -17,7 +17,7 @@ All of the above are in the general vision for Quarks, but not all are implement
 * Applications can be added or removed at any time.
 * The ControlService is a work-in-progress to allowing arbitrary control objects to be registered by Quarks (e.g. job control), applications or application services, and then updated through the message hub.
 
-# Plug & Play
+## Plug & Play
 
 Features in general should be optional rather than mandatory, implemented though:
 

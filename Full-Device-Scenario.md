@@ -35,3 +35,9 @@ Here is a potential example deployment (showing only a single device) with:
 * System monitoring application looking at the running applications and sending monitoring information back to the IoT scale message hub.
 
 ![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/FullScenario.png)
+
+## Random Ideas
+
+* Have a core function be the provider generate a stream of job status events (start, stop, add, pause etc.).
+  * This can then have any local analytics performed on it as well as a system app to send the events back to the message hub.
+  * similar for metrics?

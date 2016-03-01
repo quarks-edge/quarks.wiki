@@ -6,6 +6,7 @@ From discussions with a couple of potential Quarks users some themes are emergin
 * Applications within the same provider need to exchange data, say in a publish-subscribe model.
   * This is also required when a single connection is used to communicate with the IoT scale message hub, so multiple applications need to send data to the message hub without having an individual connection. So almost a Quarks system application that is responsible for publishing to and subscribing from the IoT message hub, and then Quarks apps can publish to a topic that is subscribed to by the ioTDevice app for subsequent sending up to the message hub.
 * Applications need to be controlled from the back-end, e.g. started stopped etc.
+* Applications need to restart on failure.
 * Application status (e.g. running paused etc.) needs to be reported back through the message hub to interested consumers.
 * Application metrics need to be be reported back through the message hub to interested consumers.
 
@@ -26,6 +27,11 @@ Features in general should be optional rather than mandatory, implemented though
 
 DirectProvider may remain as the most basic provider, while a new provider might be added that extends DirectProvider but adds in more functionality by addition of services and/or system applications.
 
-## Diagram
+## Example Deployment
+
+Here is a potential example deployment (showing only a single device) with:
+* two analytic Quarks applications communicating with each other and the system IoTDevice application
+* System IoTDevice application responsible for communicating with the IoT scale message hub
+* System monitoring application looking at the running applications and sending monitoring information back to the IoT scale message hub.
 
 ![](https://raw.githubusercontent.com/wiki/quarks-edge/quarks/images/FullScenario.png)

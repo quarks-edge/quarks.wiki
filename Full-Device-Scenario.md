@@ -25,3 +25,7 @@ Features in general should be optional rather than mandatory, implemented though
  * "system" applications - thus extend the complete Quarks system itself by using Quarks, not hard-coding features into runtimes.
 
 DirectProvider may remain as the most basic provider, while a new provider might be added that extends DirectProvider but adds in more functionality by addition of services and/or system applications.
+
+## Diagram
+
+![](/images/FullScenario.png)

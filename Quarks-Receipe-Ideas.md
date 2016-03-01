@@ -9,3 +9,7 @@ Feel free to add more.
   * Using batch aggregation
   * Continuous aggregation with filtering
   * Heartbeat with a collection of values
+* Sending data to an IoT scale Message Hub
+  * IBM Watson IoT Platform
+  * MQTT
+* Using Kafka

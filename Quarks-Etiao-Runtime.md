@@ -5,7 +5,7 @@ Etiao executes a data flow graph consisting of _oplets_ connected by _streams_. 
 
 Each oplet in a  data flow graph is a stream processor, with four common types:
 * Source oplet : Sources (originates) streams typically creating tuples from sensors etc.
-* Intermediate oplet : Processes tuples on its input(s) and submit tuples to it output(s) based upon its processing.
+* Processing oplet : Processes tuples on its input(s) and submit tuples to it output(s) based upon its processing.
 * Sink oplet : Sinks (terminates) a stream by processing its tuples and sending them to an external system, such as an IoT scale message hub for further analytics by back-end systems.
 * Peek oplet : Oplet that _peeks_ at an input tuple and always sends the tuple unmodified to its output port.
 

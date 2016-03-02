@@ -2,6 +2,18 @@ Potential list of recipes that could be simply written up:
 
 Feel free to add more.
 
+Starting from "Hello Quarks":
+Tutorial:
+* Hello Quarks
+* How to write a source function
+* How to write a sink function
+* How to write a map function
+* How to split a stream
+* How to union a stream
+* How to keep track of state in an operator
+* Windowing: keeping the last ten minutes of data
+  * Windowing: performing an aggregation of a window
+  * Windowing: keeping the last 1000 data items
 * Detect a sensor value out of expected range
   * simple filtering
   * deadband filter

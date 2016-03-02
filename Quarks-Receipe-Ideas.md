@@ -8,6 +8,7 @@ Tutorial:
 * How to write a source function
 * How to write a sink function
 * How to write a map function
+* Re-using a stream
 * How to split a stream
 * How to union a stream
 * How to keep track of state in an operator

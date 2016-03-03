@@ -2,6 +2,8 @@ Potential list of recipes that could be simply written up:
 
 Feel free to add more.
 
+Anyone can write one of these recipes for the wiki or documentation site (or elsewhere).
+
 Starting from "Hello Quarks":
 Tutorial:
 * Hello Quarks

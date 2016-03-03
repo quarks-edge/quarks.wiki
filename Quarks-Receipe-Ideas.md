@@ -26,3 +26,8 @@ Tutorial:
   * IBM Watson IoT Platform
   * MQTT
 * Using Kafka
+* How to acquire and process sensor data on a Raspberry Pi
+  * light sensor
+  * temperature sensor
+  * button?
+  * motion detector

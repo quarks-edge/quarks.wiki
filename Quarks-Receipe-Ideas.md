@@ -13,7 +13,7 @@ Tutorial:
 * Re-using a stream
 * How to split a stream
 * How to union a stream
-* How to keep track of state in an operator
+* How to write a stateful function
 * Windowing: keeping the last ten minutes of data
   * Windowing: performing an aggregation of a window
   * Windowing: keeping the last 1000 data items

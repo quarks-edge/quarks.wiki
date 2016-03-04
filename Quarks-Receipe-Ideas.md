@@ -27,6 +27,7 @@ Tutorial:
 * Sending data to an IoT scale Message Hub
   * IBM Watson IoT Platform
   * MQTT
+* How to create a metric
 * Using Kafka
 * How to acquire and process sensor data on a Raspberry Pi
   * light sensor
